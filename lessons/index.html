@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спецификация Этапа 1 — Roblox Studio (8 лет)</title>
+    <style>
+:root {
+    --primary: #0066cc;
+    --primary-light: #e6f0fa;
+    --accent: #ff6b00;
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #212529;
+    --text-muted: #555e68;
+    --border: #dee2e6;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    padding: 20px;
+}
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    background: var(--card-bg);
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    padding: 30px 40px;
+    border: 1px solid var(--border);
+}
+.nav-top {
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+}
+.nav-top a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+.nav-top a:hover {
+    text-decoration: underline;
+}
+.badge {
+    display: inline-block;
+    background: var(--primary-light);
+    color: var(--primary);
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+h1 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: #111;
+}
+.goal-box {
+    background: var(--primary-light);
+    border-left: 4px solid var(--primary);
+    padding: 12px 16px;
+    border-radius: 0 6px 6px 0;
+    margin-bottom: 25px;
+}
+.goal-box strong {
+    color: var(--primary);
+}
+h2 {
+    font-size: 1.25rem;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    color: #222;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 5px;
+}
+ul, ol {
+    margin-left: 22px;
+    margin-bottom: 15px;
+}
+li {
+    margin-bottom: 8px;
+}
+kbd {
+    background-color: #eee;
+    border-radius: 4px;
+    border: 1px solid #b4b4b4;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, .2);
+    color: #333;
+    display: inline-block;
+    font-size: 0.85em;
+    font-weight: 700;
+    line-height: 1;
+    padding: 3px 6px;
+    white-space: nowrap;
+}
+.practice-box {
+    background: #fff8f3;
+    border: 1px solid #ffd8bd;
+    border-left: 4px solid var(--accent);
+    padding: 15px 18px;
+    border-radius: 6px;
+    margin-top: 25px;
+}
+.practice-box h3 {
+    color: var(--accent);
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+.footer-nav {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid var(--border);
+    font-size: 0.95rem;
+}
+.footer-nav a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+.footer-nav a:hover {
+    text-decoration: underline;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+th, td {
+    text-align: left;
+    padding: 12px 15px;
+    border-bottom: 1px solid var(--border);
+}
+th {
+    background-color: var(--primary-light);
+    color: var(--primary);
+}
+tr:hover {
+    background-color: #f1f5f9;
+}
+td a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+td a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+<body>
+    <div class="container">
+        
+    <span class="badge">Учебный модуль • Возраст: 8 лет</span>
+    <h1>Спецификация Этапа 1: Освоение Roblox Studio и 3D-мира</h1>
+    <div class="goal-box">
+        <strong>Общая задача этапа (Месяц 1):</strong> научить ребёнка свободно ориентироваться в трёхмерном пространстве, работать с базовыми деталями, настраивать их физику и создать первую полноценную полосу препятствий (Obby) без написания кода.
+    </div>
+    
+    <h2>Структура конспектов и материалы</h2>
+    <p>Каждый конспект оформлен в виде отдельной страницы с кратким разбором теории, горячими клавишами и практическим заданием для закрепления.</p>
+    
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 16%;">Занятия</th>
+                <th style="width: 34%;">Тема и ссылка на конспект</th>
+                <th style="width: 50%;">Краткое пояснение</th>
+            </tr>
+        </thead>
+        <tbody>
+            
+        <tr>
+            <td><strong>Занятие 1–2</strong></td>
+            <td><a href="lesson_1_2.html">Интерфейс и навигация в 3D-мире</a></td>
+            <td>Установка Roblox Studio, знакомство с рабочими окнами, управление камерой в 3D-пространстве и создание первых примитивов (Part).</td>
+        </tr>
+    
+        <tr>
+            <td><strong>Занятие 3–4</strong></td>
+            <td><a href="lesson_3_4.html">Инструменты трансформации и точность</a></td>
+            <td>Освоение инструментов Select, Move, Scale и Rotate. Настройка сетки привязки (Snap to Grid) и режима столкновений (Collisions).</td>
+        </tr>
+    
+        <tr>
+            <td><strong>Занятие 5–6</strong></td>
+            <td><a href="lesson_5_6.html">Внешний вид и физика объектов (Properties)</a></td>
+            <td>Настройка цвета, материалов (неон, лёд, дерево), прозрачности и ключевых физических параметров Anchored и CanCollide.</td>
+        </tr>
+    
+        <tr>
+            <td><strong>Занятие 7–8</strong></td>
+            <td><a href="lesson_7_8.html">Редактор ландшафта (Terrain) и первый проект</a></td>
+            <td>Создание природного рельефа (горы, реки, дороги) и сборка финальной игры этапа — полосы препятствий (Obby) без кода.</td>
+        </tr>
+    
+        </tbody>
+    </table>
+
+    <div class="practice-box">
+        <h3>Требования к окружению перед стартом</h3>
+        <ul>
+            <li>Установленная программа <strong>Roblox Studio</strong> (интерфейс на английском языке).</li>
+            <li>Обязательно наличие <strong>компьютерной мыши с колёсиком</strong> для навигации в 3D-сцене.</li>
+            <li>Длительность одного занятия: 45–60 минут (20 мин теория + 30–40 мин практика).</li>
+        </ul>
+    </div>
+
+    </div>
+</body>
+</html>
