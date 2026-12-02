@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Size - изменение размера детали скриптом</title>
+    <link rel="stylesheet" href="../assets/style.css" />
+    <!-- Подключение темы для подсветки синтаксиса Prism.js -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Size - изменение размера детали скриптом</h1>
+        <p>Учимся управлять габаритами объектов в мире Roblox с помощью Vector3</p>
+      </header>
+
+      <main>
+        <section>
+          <h2>1. Как работает свойство Size</h2>
+          <p>
+            Свойство <code class="inline">Size</code> отвечает за физические
+            размеры детали (длину, высоту и ширину) в студах — стандартных
+            единицах измерения Roblox.
+          </p>
+          <p>
+            Так как любой объект в 3D-пространстве имеет три измерения, для
+            задания размера используется тип данных
+            <code class="inline">Vector3.new(X, Y, Z)</code>:
+          </p>
+          <ol>
+            <li>
+              <strong>X (ширина):</strong> размер детали слева направо.
+            </li>
+            <li>
+              <strong>Y (высота):</strong> размер детали снизу вверх.
+            </li>
+            <li>
+              <strong>Z (глубина / длина):</strong> размер детали спереди назад.
+            </li>
+          </ol>
+
+          <img
+            src="img/size.webp"
+            alt="Деталь в Roblox и её координатные оси X, Y, Z"
+            style="max-width: 100%; height: auto; border-radius: 10px; margin: 12px 0; display: block;"
+          />
+        </section>
+
+        <section>
+          <h2>2. Пример скрипта</h2>
+          <p>
+            Посмотрим, как найти существующую деталь в
+            <code class="inline">workspace</code> и изменить её размер в коде:
+          </p>
+
+          <pre><code class="language-lua">-- 1. Находим деталь в Workspace
+local part = workspace.Part
+
+-- 2. Задаём точный размер (ширина 10, высота 2, длина 8)
+part.Size = Vector3.new(10, 2, 8)
+
+-- 3. Увеличиваем текущий размер на 4 студа по высоте (ось Y)
+part.Size = part.Size + Vector3.new(0, 4, 0)</code></pre>
+        </section>
+
+        <section>
+          <h2>3. Пояснение к коду</h2>
+          <ol>
+            <li>
+              <strong>Получение объекта:</strong>
+              <code class="inline">local part = workspace.Part</code> —
+              находит объект с именем <code class="inline">Part</code> внутри
+              <code class="inline">workspace</code> и записывает его в
+              переменную <code class="inline">part</code>.
+            </li>
+            <li>
+              <strong>Установка нового размера:</strong>
+              <code class="inline">part.Size = Vector3.new(10, 2, 8)</code> —
+              полностью заменяет старые габариты детали на новые: 10 студов в
+              ширину, 2 в высоту и 8 в длину.
+            </li>
+            <li>
+              <strong>Плавное или относительное изменение:</strong>
+              <code class="inline">part.Size = part.Size + Vector3.new(0, 4, 0)</code>
+              — прибавляет 4 студа к текущей высоте детали, оставляя ширину и
+              длину без изменений.
+            </li>
+          </ol>
+
+          <div class="tip">
+            <strong>Важно знать:</strong>
+            Изменять отдельную ось напрямую (например, написать
+            <code class="inline">part.Size.Y = 5</code>) в Roblox нельзя — это
+            вызовет ошибку. Всегда создавайте новый
+            <code class="inline">Vector3.new(...)</code> или прибавляйте к
+            текущему <code class="inline">part.Size</code>.
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Подключение скриптов Prism.js и компонента для языка Lua -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-lua.min.js"></script>
+  </body>
+</html>

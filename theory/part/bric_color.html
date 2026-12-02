@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BrickColor - таблица популярных цветов в Roblox</title>
+    <link rel="stylesheet" href="../assets/style.css" />
+    <!-- Подключение темы для подсветки синтаксиса Prism.js -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css"
+    />
+    <style>
+      .color-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 14px 0 18px;
+        font-size: 0.94rem;
+      }
+
+      .color-table th,
+      .color-table td {
+        padding: 11px 14px;
+        text-align: left;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .color-table th {
+        background: #f8fafc;
+        color: var(--primary-dark);
+        font-weight: 600;
+      }
+
+      .color-table tr:hover td {
+        background: #f8fafc;
+      }
+
+      .swatch {
+        display: inline-block;
+        width: 24px;
+        height: 24px;
+        border-radius: 6px;
+        border: 1px solid rgba(0, 0, 0, 0.15);
+        vertical-align: middle;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>BrickColor - таблица популярных цветов</h1>
+        <p>Справочник стандартных именованных цветов палитры Roblox для использования в скриптах</p>
+      </header>
+
+      <main>
+        <section>
+          <h2>1. Как работает BrickColor</h2>
+          <p>
+            Тип данных <code class="inline">BrickColor</code> представляет собой классическую
+            палитру Roblox, в которой каждому оттенку присвоено уникальное имя и числовой код.
+          </p>
+          <p>
+            Чтобы применить цвет из таблицы к детали, передайте его точное название
+            в конструктор <code class="inline">BrickColor.new("Название")</code>.
+          </p>
+        </section>
+
+        <section>
+          <h2>2. Таблица популярных цветов BrickColor</h2>
+          <table class="color-table">
+            <thead>
+              <tr>
+                <th>Образец</th>
+                <th>Название (BrickColor)</th>
+                <th>Номер</th>
+                <th>RGB</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="swatch" style="background: rgb(242, 243, 243);"></span></td>
+                <td><code class="inline">White</code></td>
+                <td>1</td>
+                <td>242, 243, 243</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(163, 162, 165);"></span></td>
+                <td><code class="inline">Medium stone grey</code></td>
+                <td>194</td>
+                <td>163, 162, 165</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(99, 95, 98);"></span></td>
+                <td><code class="inline">Dark stone grey</code></td>
+                <td>199</td>
+                <td>99, 95, 98</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(27, 42, 53);"></span></td>
+                <td><code class="inline">Black</code></td>
+                <td>26</td>
+                <td>27, 42, 53</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(17, 17, 17);"></span></td>
+                <td><code class="inline">Really black</code></td>
+                <td>1003</td>
+                <td>17, 17, 17</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(196, 40, 28);"></span></td>
+                <td><code class="inline">Bright red</code></td>
+                <td>21</td>
+                <td>196, 40, 28</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(255, 0, 0);"></span></td>
+                <td><code class="inline">Really red</code></td>
+                <td>1004</td>
+                <td>255, 0, 0</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(218, 133, 65);"></span></td>
+                <td><code class="inline">Bright orange</code></td>
+                <td>106</td>
+                <td>218, 133, 65</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(213, 115, 61);"></span></td>
+                <td><code class="inline">Neon orange</code></td>
+                <td>1005</td>
+                <td>213, 115, 61</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(245, 205, 48);"></span></td>
+                <td><code class="inline">Bright yellow</code></td>
+                <td>24</td>
+                <td>245, 205, 48</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(255, 255, 0);"></span></td>
+                <td><code class="inline">New Yeller</code></td>
+                <td>1009</td>
+                <td>255, 255, 0</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(75, 151, 75);"></span></td>
+                <td><code class="inline">Bright green</code></td>
+                <td>37</td>
+                <td>75, 151, 75</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(0, 255, 0);"></span></td>
+                <td><code class="inline">Lime green</code></td>
+                <td>1020</td>
+                <td>0, 255, 0</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(40, 127, 71);"></span></td>
+                <td><code class="inline">Dark green</code></td>
+                <td>28</td>
+                <td>40, 127, 71</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(13, 105, 172);"></span></td>
+                <td><code class="inline">Bright blue</code></td>
+                <td>23</td>
+                <td>13, 105, 172</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(0, 0, 255);"></span></td>
+                <td><code class="inline">Really blue</code></td>
+                <td>1010</td>
+                <td>0, 0, 255</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(4, 175, 236);"></span></td>
+                <td><code class="inline">Cyan</code></td>
+                <td>1013</td>
+                <td>4, 175, 236</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(107, 50, 124);"></span></td>
+                <td><code class="inline">Bright violet</code></td>
+                <td>104</td>
+                <td>107, 50, 124</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(255, 0, 191);"></span></td>
+                <td><code class="inline">Hot pink</code></td>
+                <td>1032</td>
+                <td>255, 0, 191</td>
+              </tr>
+              <tr>
+                <td><span class="swatch" style="background: rgb(105, 64, 40);"></span></td>
+                <td><code class="inline">Reddish brown</code></td>
+                <td>192</td>
+                <td>105, 64, 40</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section>
+          <h2>3. Пример использования в скрипте</h2>
+          <pre><code class="language-lua">local part = workspace.Part
+
+-- Установка цвета по имени из таблицы
+part.BrickColor = BrickColor.new("Bright blue")
+
+-- Установка цвета по числовому коду
+part.BrickColor = BrickColor.new(1004) -- Really red
+
+-- Выбор случайного цвета из всей палитры BrickColor
+part.BrickColor = BrickColor.random()</code></pre>
+
+          <div class="tip">
+            <strong>Важно знать:</strong>
+            Названия цветов чувствительны к регистру и пробелам. Например,
+            <code class="inline">"Lime green"</code> пишется со строчной буквы во втором слове,
+            а <code class="inline">"New Yeller"</code> — с заглавной.
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Подключение скриптов Prism.js и компонента для языка Lua -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-lua.min.js"></script>
+  </body>
+</html>

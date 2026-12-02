@@ -1,58 +1,121 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../../css/bootstrap.min.css">
-    <link rel="stylesheet" href="../../css/style.css">
-    <title>Part Color - Roblox Theory</title>
-</head>
-<body>
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Color - изменение цвета детали скриптом</title>
+    <link rel="stylesheet" href="../assets/style.css" />
+    <!-- Подключение темы для подсветки синтаксиса Prism.js -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css"
+    />
+  </head>
+  <body>
     <div class="container">
-		<h1 class="text-center">Part Color - Roblox Theory</h1>
-        <div class="row">
-            <table class="table table-striped table-bordered table-hove">
-                <thead class="thead-dark">
-                    <tr>
-                        <th class="text-center">#</th>
-                        <th class="text-center">Name</th>
-                        <th class="text-center">Remark</th>
-                    </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td class="text-center">1</td>
-                            <td>
-                                <a href="https://drive.google.com/file/d/1edMlmdV8_Pjq92sPtNbu-Tnf3IKrFmk3/view?usp=sharing">Difference Color & BrikColor</a>
-                            </td>
-                            <td>Отличие Color и BrikColor</td>
-                        </tr>
-						<tr>
-                            <td class="text-center">2</td>
-                            <td>
-                                <a href="https://drive.google.com/file/d/14OGZ_xYuz8V4aFcYlLBN_rNStfSSve0U/view?usp=sharing">Color</a>
-                            </td>
-                            <td>Изменение цвета при помощи Color</td>
-                        </tr>
-						<tr>
-                            <td class="text-center">3</td>
-                            <td>
-                                <a href="https://drive.google.com/file/d/133U_6A1s6TkoHe6Dpo-GPz7aU5dgLvDm/view?usp=sharing">BrikColor</a>
-                            </td>
-                            <td>Изменение цвета при помощи BrikColor</td>
-                        </tr>
-						<tr>
-                            <td class="text-center">4</td>
-                            <td>
-                                <a href="https://drive.google.com/file/d/1UMdDFZ1hBWx-qo3UTD3KVZfeczZWJWLC/view?usp=sharing">Colors Table</a>
-                            </td>
-                            <td>Таблица встроенных цветов</td>
-                        </tr>
-                    </tbody>
-                </thead>
-            </table>
-        </div>
+      <header>
+        <h1>Color - изменение цвета детали скриптом</h1>
+        <p>Учимся управлять цветом объектов в мире Roblox с помощью Color3 и BrickColor</p>
+      </header>
+
+      <main>
+        <section>
+          <h2>1. Как работает свойство Color</h2>
+          <p>
+            Свойство <code class="inline">Color</code> отвечает за визуальный оттенок
+            детали в Roblox и использует тип данных <code class="inline">Color3</code>,
+            позволяющий выбрать любой из более чем 16 миллионов цветов.
+          </p>
+          <p>
+            Задать значение <code class="inline">Color3</code> можно тремя основными способами:
+          </p>
+          <ol>
+            <li>
+              <strong>Color3.fromRGB(R, G, B):</strong> самый популярный способ.
+              Принимает значения красного, зелёного и синего каналов в диапазоне от
+              <code class="inline">0</code> до <code class="inline">255</code>.
+            </li>
+            <li>
+              <strong>Color3.new(R, G, B):</strong> использует нормализованные
+              дробные числа от <code class="inline">0</code> до <code class="inline">1</code>.
+            </li>
+            <li>
+              <strong>Color3.fromHex("#HEX"):</strong> создаёт цвет из привычного
+              веб-формата HEX (например, <code class="inline">"#FF5733"</code>).
+            </li>
+          </ol>
+
+          <img
+            src="img/color.webp"
+            alt="Палитра RGB и свойство Color детали в Roblox"
+            style="max-width: 100%; height: auto; border-radius: 10px; margin: 12px 0; display: block;"
+          />
+        </section>
+
+        <section>
+          <h2>2. Пример скрипта</h2>
+          <p>
+            Посмотрим, как найти существующую деталь в
+            <code class="inline">workspace</code> и изменить её цвет в коде:
+          </p>
+
+          <pre><code class="language-lua">-- 1. Находим деталь в Workspace
+local part = workspace.Part
+
+-- 2. Задаём яркий красный цвет через RGB (значения от 0 до 255)
+part.Color = Color3.fromRGB(255, 50, 50)
+
+-- 3. Альтернатива: задаём цвет через HEX-код
+part.Color = Color3.fromHex("#00A2FF")
+
+-- 4. Альтернатива: задаём цвет через стандартную палитру BrickColor
+part.BrickColor = BrickColor.new("Lime green")</code></pre>
+        </section>
+
+        <section>
+          <h2>3. Пояснение к коду</h2>
+          <ol>
+            <li>
+              <strong>Получение объекта:</strong>
+              <code class="inline">local part = workspace.Part</code> —
+              находит объект с именем <code class="inline">Part</code> внутри
+              <code class="inline">workspace</code> и записывает его в
+              переменную <code class="inline">part</code>.
+            </li>
+            <li>
+              <strong>Установка цвета через RGB:</strong>
+              <code class="inline">part.Color = Color3.fromRGB(255, 50, 50)</code> —
+              окрашивает деталь в красный цвет, смешивая максимум красного (255)
+              и немного зелёного и синего (по 50).
+            </li>
+            <li>
+              <strong>Использование HEX-кода:</strong>
+              <code class="inline">part.Color = Color3.fromHex("#00A2FF")</code> —
+              удобно, если вы скопировали код оттенка из графического редактора
+              или палитры цветов.
+            </li>
+            <li>
+              <strong>Свойство BrickColor:</strong>
+              <code class="inline">part.BrickColor = BrickColor.new("Lime green")</code> —
+              позволяет выбрать готовый именованный цвет из классической палитры
+              Roblox и автоматически обновляет свойство <code class="inline">Color</code>.
+            </li>
+          </ol>
+
+          <div class="tip">
+            <strong>Важно знать:</strong>
+            Не путайте <code class="inline">Color3.new(255, 0, 0)</code> и
+            <code class="inline">Color3.fromRGB(255, 0, 0)</code>. В методе
+            <code class="inline">Color3.new()</code> максимальное значение равно
+            <code class="inline">1</code>, поэтому передача чисел больше единицы
+            приведёт к некорректному отображению цвета.
+          </div>
+        </section>
+      </main>
     </div>
-</body>
+
+    <!-- Подключение скриптов Prism.js и компонента для языка Lua -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-lua.min.js"></script>
+  </body>
 </html>

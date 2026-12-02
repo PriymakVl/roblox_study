@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transparency - изменение прозрачности детали скриптом</title>
+    <link rel="stylesheet" href="../assets/style.css" />
+    <!-- Подключение темы для подсветки синтаксиса Prism.js -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Transparency - изменение прозрачности детали скриптом</h1>
+        <p>Учимся делать объекты в мире Roblox полупрозрачными или полностью невидимыми</p>
+      </header>
+
+      <main>
+        <section>
+          <h2>1. Как работает свойство Transparency</h2>
+          <p>
+            Свойство <code class="inline">Transparency</code> отвечает за то,
+            насколько хорошо видна деталь в игре. Оно задаётся обычным дробным
+            числом от <code class="inline">0</code> до <code class="inline">1</code>:
+          </p>
+          <ol>
+            <li>
+              <strong><code class="inline">0</code> — полностью непрозрачная:</strong>
+              стандартное значение для всех новых деталей, объект виден целиком.
+            </li>
+            <li>
+              <strong><code class="inline">0.5</code> — полупрозрачная:</strong>
+              деталь выглядит как стекло или призрак, сквозь неё видно другие объекты.
+            </li>
+            <li>
+              <strong><code class="inline">1</code> — полностью невидимая:</strong>
+              деталь полностью исчезает с экрана, но остаётся в мире.
+            </li>
+          </ol>
+
+          <img
+            src="img/transparency.webp"
+            alt="Примеры прозрачности детали в Roblox: 0, 0.5 и 1"
+            style="max-width: 100%; height: auto; border-radius: 10px; margin: 12px 0; display: block;"
+          />
+        </section>
+
+        <section>
+          <h2>2. Пример скрипта</h2>
+          <p>
+            Посмотрим, как найти существующую деталь в
+            <code class="inline">workspace</code> и плавно или мгновенно изменить
+            её прозрачность в коде:
+          </p>
+
+          <pre><code class="language-lua">-- 1. Находим деталь в Workspace
+local part = workspace.Part
+
+-- 2. Делаем деталь полупрозрачной (как стекло)
+part.Transparency = 0.5
+
+-- 3. Ждём 2 секунды и делаем деталь полностью невидимой
+task.wait(2)
+part.Transparency = 1</code></pre>
+        </section>
+
+        <section>
+          <h2>3. Пояснение к коду</h2>
+          <ol>
+            <li>
+              <strong>Получение объекта:</strong>
+              <code class="inline">local part = workspace.Part</code> —
+              находит объект с именем <code class="inline">Part</code> внутри
+              <code class="inline">workspace</code> и сохраняет ссылку на него в
+              переменную <code class="inline">part</code>.
+            </li>
+            <li>
+              <strong>Установка полупрозрачности:</strong>
+              <code class="inline">part.Transparency = 0.5</code> —
+              устанавливает прозрачность на 50%, благодаря чему сквозь деталь
+              можно смотреть.
+            </li>
+            <li>
+              <strong>Полное скрытие объекта:</strong>
+              <code class="inline">part.Transparency = 1</code> —
+              после паузы в 2 секунды (<code class="inline">task.wait(2)</code>)
+              делает деталь невидимой для игроков.
+            </li>
+          </ol>
+
+          <div class="tip">
+            <strong>Важно знать:</strong>
+            Когда <code class="inline">part.Transparency = 1</code>, деталь
+            становится невидимой, но игрок всё равно может в неё упереться или
+            встать на неё. Чтобы сквозь невидимую деталь можно было ещё и пройти,
+            дополнительно отключите столкновения:
+            <code class="inline">part.CanCollide = false</code>.
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Подключение скриптов Prism.js и компонента для языка Lua -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-lua.min.js"></script>
+  </body>
+</html>

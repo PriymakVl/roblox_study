@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Position - изменение положения детали скриптом</title>
+    <link rel="stylesheet" href="../assets/style.css" />
+    <!-- Подключение темы для подсветки синтаксиса Prism.js -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Position - изменение положения детали скриптом</h1>
+        <p>Учимся перемещать объекты в 3D-пространстве Roblox с помощью Vector3</p>
+      </header>
+
+      <main>
+        <section>
+          <h2>1. Как работает свойство Position</h2>
+          <p>
+            Свойство <code class="inline">Position</code> определяет точные
+            координаты центра детали в игровом мире (измеряются в студах).
+          </p>
+          <p>
+            Как и для размера, для задания координат в 3D-пространстве
+            используется тип данных
+            <code class="inline">Vector3.new(X, Y, Z)</code>:
+          </p>
+          <ol>
+            <li>
+              <strong>X (восток / запад):</strong> положение детали по
+              горизонтали слева направо.
+            </li>
+            <li>
+              <strong>Y (высота):</strong> положение детали по вертикали
+              (расстояние от уровня пола).
+            </li>
+            <li>
+              <strong>Z (север / юг):</strong> положение детали в глубину
+              спереди назад.
+            </li>
+          </ol>
+
+          <img
+            src="img/position.webp"
+            alt="Координаты детали в Roblox по осям X, Y, Z"
+            style="max-width: 100%; height: auto; border-radius: 10px; margin: 12px 0; display: block;"
+          />
+        </section>
+
+        <section>
+          <h2>2. Пример скрипта</h2>
+          <p>
+            Посмотрим, как найти деталь в
+            <code class="inline">workspace</code> и переместить её в нужную
+            точку с помощью кода:
+          </p>
+
+          <pre><code class="language-lua">-- 1. Находим деталь в Workspace
+local part = workspace.Part
+
+-- 2. Перемещаем деталь в конкретную точку мира (X = 0, Y = 15, Z = -20)
+part.Position = Vector3.new(0, 15, -20)
+
+-- 3. Поднимаем деталь на 5 студов вверх от её текущей позиции
+part.Position = part.Position + Vector3.new(0, 5, 0)</code></pre>
+        </section>
+
+        <section>
+          <h2>3. Пояснение к коду</h2>
+          <ol>
+            <li>
+              <strong>Получение объекта:</strong>
+              <code class="inline">local part = workspace.Part</code> —
+              находит объект с именем <code class="inline">Part</code> внутри
+              <code class="inline">workspace</code> и сохраняет ссылку на него
+              в переменную <code class="inline">part</code>.
+            </li>
+            <li>
+              <strong>Телепортация в заданную точку:</strong>
+              <code class="inline">part.Position = Vector3.new(0, 15, -20)</code> —
+              мгновенно переносит центр детали в указанные мировые координаты:
+              0 по оси X, 15 по высоте Y и -20 по оси Z.
+            </li>
+            <li>
+              <strong>Сдвиг относительно текущего места:</strong>
+              <code class="inline">part.Position = part.Position + Vector3.new(0, 5, 0)</code>
+              — прибавляет 5 студов к текущей высоте объекта, не меняя его
+              координаты X и Z.
+            </li>
+          </ol>
+
+          <div class="tip">
+            <strong>Важно знать:</strong>
+            Изменять отдельную координату напрямую (например, написать
+            <code class="inline">part.Position.Y = 10</code>) в Roblox нельзя —
+            это вызовет ошибку. Всегда присваивайте новый
+            <code class="inline">Vector3.new(...)</code> целиком. Кроме того,
+            если над перемещаемой деталью находятся другие объекты,
+            <code class="inline">Position</code> автоматически сдвинет её
+            вверх, чтобы избежать застревания внутри них.
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Подключение скриптов Prism.js и компонента для языка Lua -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-lua.min.js"></script>
+  </body>
+</html>

@@ -1,44 +1,104 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../../css/bootstrap.min.css">
-    <link rel="stylesheet" href="../../css/style.css">
-    <title>Part Create - Roblox Theory</title>
-</head>
-<body>
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Part - создание детали скриптом</title>
+    <link rel="stylesheet" href="../assets/style.css" />
+    <!-- Подключение темы для подсветки синтаксиса Prism.js -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css"
+    />
+  </head>
+  <body>
     <div class="container">
-		<h1 class="text-center">Part Create - Roblox Theory</h1>
-        <div class="row">
-            <table class="table table-striped table-bordered table-hove">
-                <thead class="thead-dark">
-                    <tr>
-                        <th class="text-center">#</th>
-                        <th class="text-center">Name</th>
-                        <th class="text-center">Remark</th>
-                    </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td class="text-center">1</td>
-                            <td>
-                                <a href="https://drive.google.com/file/d/1fwezSfIcSVIkf10rlkojY8Zysftyni9D/view?usp=sharing">Create Part</a>
-                            </td>
-                            <td>Создание 'Детали'</td>
-                        </tr>
-						<tr>
-                            <td class="text-center">2</td>
-                            <td>
-                                <a href="https://drive.google.com/file/d/1dzboxivDkHn-2E3se8_XHnkLqeV0DW26/view?usp=sharing">Script Parent</a>
-                            </td>
-                            <td>Получение part через script</td>
-                        </tr>
-                    </tbody>
-                </thead>
-            </table>
-        </div>
+      <header>
+        <h1>Part - создание детали скриптом</h1>
+        <p>Учимся динамически создавать объекты в мире Roblox при помощи кода</p>
+      </header>
+
+      <main>
+        <section>
+          <h2>1. Как создать деталь в коде</h2>
+          <p>
+            В Roblox можно создавать объекты прямо во время игры, не добавляя
+            их заранее в окно Explorer. Для этого используется функция
+            <code class="inline">Instance.new("Part")</code>.
+          </p>
+          <p>
+            Чтобы деталь появилась в игровом мире и стала видимой, её нужно
+            поместить в контейнер <code class="inline">workspace</code>.
+          </p>
+        </section>
+
+        <section>
+          <h2>2. Пример скрипта</h2>
+          <p>
+            Рассмотрим полный цикл создания и настройки новой детали в скрипте:
+          </p>
+
+          <pre><code class="language-lua">-- 1. Создаем новый Part
+local part = Instance.new("Part") -- Создаёт новый объект Part.
+
+-- 2. Настраиваем свойства
+part.Name = 'detail' -- Изменяет название Part
+part.Size = Vector3.new(4, 1, 6) -- Размер: 4×1×6.
+part.Position = Vector3.new(0, 10, 0) -- Координаты в мире.
+
+-- 3. Помещаем объект в Workspace (делайте это в самом конце для оптимизации)
+part.Parent = workspace</code></pre>
+        </section>
+
+        <section>
+          <h2>3. Пояснение к коду</h2>
+          <ol>
+            <li>
+              <strong>Создание объекта:</strong>
+              <code class="inline">local part = Instance.new("Part")</code> —
+              создаёт в памяти пустой блок и сохраняет ссылку на него в
+              переменную <code class="inline">part</code>. На этом этапе деталь
+              ещё не видна в игре.
+            </li>
+            <li>
+              <strong>Имя детали:</strong>
+              <code class="inline">part.Name = 'detail'</code> — задаёт имя
+              объекта, под которым он отобразится в окне
+              <strong>Explorer</strong>.
+            </li>
+            <li>
+              <strong>Размеры:</strong>
+              <code class="inline">part.Size = Vector3.new(4, 1, 6)</code> —
+              устанавливает габариты детали по осям X (ширина — 4), Y (высота —
+              1) и Z (длина — 6).
+            </li>
+            <li>
+              <strong>Позиция в мире:</strong>
+              <code class="inline">part.Position = Vector3.new(0, 10, 0)</code>
+              — размещает центр детали в точке с координатами X=0, Y=10 (на
+              высоте 10 студов над землёй), Z=0.
+            </li>
+            <li>
+              <strong>Добавление в игру:</strong>
+              <code class="inline">part.Parent = workspace</code> — переносит
+              настроенную деталь в рабочее пространство игры.
+            </li>
+          </ol>
+
+          <div class="tip">
+            <strong>Важно для оптимизации:</strong>
+            Всегда задавайте свойство <code class="inline">Parent</code> в самом
+            конце, после настройки размера, цвета и позиции. Если сначала
+            добавить объект в <code class="inline">workspace</code>, а затем
+            менять его свойства, движку придётся перерисовывать деталь после
+            каждой строки кода.
+          </div>
+        </section>
+      </main>
     </div>
-</body>
+
+    <!-- Подключение скриптов Prism.js и компонента для языка Lua -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-lua.min.js"></script>
+  </body>
 </html>
