@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roblox — куда добавлять Script</title>
+    <link rel="stylesheet" href="../assets/style.css" />
+    <!-- Подключение темы для подсветки синтаксиса Prism.js -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Куда добавлять Script в Roblox</h1>
+        <p>Узнаём, в какие папки окна Explorer лучше всего помещать серверные скрипты</p>
+      </header>
+
+      <main>
+        <section>
+          <h2>1. Где может жить Script</h2>
+          <p>
+            В Roblox Studio скрипт (<code class="inline">Script</code>) можно
+            добавить в разные места окна <strong>Explorer</strong>. От того, куда
+            ты его положишь, зависит, чем он будет управлять. Чаще всего
+            используют <strong>3 места</strong>:
+          </p>
+          <ol>
+            <li><code class="inline">Part</code> — внутрь конкретной детали.</li>
+            <li><code class="inline">Workspace</code> — прямо в игровой мир.</li>
+            <li><code class="inline">ServerScriptService</code> — в специальную папку для главных скриптов.</li>
+          </ol>
+        </section>
+
+        <section>
+          <h2>2. Внутрь Part (конкретная деталь)</h2>
+          <p>
+            Если положить <code class="inline">Script</code> прямо внутрь
+            какой-нибудь детали (<code class="inline">Part</code>), он будет
+            управлять <strong>только этой деталью</strong>.
+          </p>
+          <p>
+            Например, так удобно делать лаву, которая меняет цвет, батут для
+            прыжков или монетку, которую можно подобрать.
+          </p>
+
+          <pre><code class="language-lua">-- Скрипт лежит прямо внутри детали Part
+local part = script.Parent -- Обращаемся к "родителю" скрипта
+
+part.BrickColor = BrickColor.new("Bright red") -- Красим только эту деталь</code></pre>
+
+          <div class="tip">
+            <strong>Как запомнить:</strong>
+            Если скрипт нужен только для одного предмета (двери, кнопки или ловушки) — клади его прямо внутрь этого <code class="inline">Part</code>.
+          </div>
+        </section>
+
+        <section>
+          <h2>3. В Workspace (игровой мир)</h2>
+          <p>
+            <code class="inline">Workspace</code> — это всё, что видно на карте
+            игры. Скрипт, добавленный прямо сюда, может управлять
+            <strong>разными объектами, которые находятся на карте</strong>.
+          </p>
+          <p>
+            Это удобно, когда нужно, например, создать новые детали на карте или
+            поменять свойства сразу у нескольких объектов в мире.
+          </p>
+        </section>
+
+        <section>
+          <h2>4. В ServerScriptService (главные скрипты игры)</h2>
+          <p>
+            <code class="inline">ServerScriptService</code> — это специальный
+            контейнер, который работает как <strong>секретный пульт управления</strong>
+            игрой. Игроки не видят то, что лежит внутри него.
+          </p>
+          <p>Для чего он нужен:</p>
+          <ol>
+            <li>Хранит <strong>основные скрипты игры</strong>, чтобы они не терялись среди деталей на карте.</li>
+            <li>Здесь обычно размещают код, который <strong>управляет всей игрой</strong> (например, правила раундов, таймер или подсчёт очков).</li>
+          </ol>
+
+          <div class="tip">
+            <strong>Совет для порядка:</strong>
+            Если скрипт не привязан к одной конкретной детали, лучше всего сразу
+            класть его в <code class="inline">ServerScriptService</code> — так в
+            твоём проекте всегда будет чисто и удобно искать нужный код.
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Подключение скриптов Prism.js и компонента для языка Lua -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-lua.min.js"></script>
+  </body>
+</html>

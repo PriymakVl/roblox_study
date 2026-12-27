@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roblox — типы скриптов</title>
+    <link rel="stylesheet" href="../assets/style.css" />
+    <!-- Подключение темы для подсветки синтаксиса Prism.js -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Типы скриптов в Roblox</h1>
+        <p>Узнаём, какие бывают скрипты и за что каждый из них отвечает в игре</p>
+      </header>
+
+      <main>
+        <section>
+          <h2>1. Какие бывают скрипты в Roblox</h2>
+          <p>
+            В Roblox Studio все команды для игры пишутся внутри скриптов. Чтобы игра
+            работала правильно и не путалась, в ней используется
+            <strong>3 основных типа скриптов</strong>:
+          </p>
+          <ol>
+            <li><code class="inline">Script</code> — главный серверный скрипт.</li>
+            <li><code class="inline">LocalScript</code> — личный скрипт одного игрока.</li>
+            <li><code class="inline">ModuleScript</code> — скрипт-помощник для хранения общего кода.</li>
+          </ol>
+        </section>
+
+        <section>
+          <h2>2. Script (серверный скрипт)</h2>
+          <p>
+            <code class="inline">Script</code> работает на <strong>сервере</strong> — то есть
+            главном компьютере игры. Поэтому всё, что он делает, сразу видят и
+            чувствуют <strong>все игроки</strong>.
+          </p>
+          <p>Для чего он нужен:</p>
+          <ol>
+            <li>Управляет общей <strong>логикой игры</strong> (например, старт раунда или победа).</li>
+            <li>Создаёт и изменяет объекты <code class="inline">Part</code> (цвет, размер, место).</li>
+            <li>Начисляет <strong>очки, монеты</strong> и сохраняет результаты игроков.</li>
+          </ol>
+          <div class="tip">
+            <strong>Как запомнить:</strong>
+            Если действие должно произойти сразу для всех (например, появилась новая платформа или началась игра) — выбирай <code class="inline">Script</code>.
+          </div>
+        </section>
+
+        <section>
+          <h2>3. LocalScript (локальный скрипт)</h2>
+          <p>
+            <code class="inline">LocalScript</code> работает только на компьютере или телефоне
+            <strong>одного конкретного игрока</strong>. Другие игроки не видят его работу напрямую.
+          </p>
+          <p>Для чего он нужен:</p>
+          <ol>
+            <li>Управляет <strong>камерой</strong> игрока (приближение, поворот, вид).</li>
+            <li>Отвечает за <strong>интерфейс</strong> (кнопки на экране, меню, полоску здоровья).</li>
+            <li>Ловит <strong>нажатия клавиш</strong> на клавиатуре или клики мышкой.</li>
+          </ol>
+          <div class="tip">
+            <strong>Как запомнить:</strong>
+            Если что-то касается только экрана, камеры или кнопок одного игрока — используй <code class="inline">LocalScript</code>.
+          </div>
+        </section>
+
+        <section>
+          <h2>4. ModuleScript (модульный скрипт)</h2>
+          <p>
+            <code class="inline">ModuleScript</code> сам по себе ничего не запускает — он работает как
+            <strong>удобная коробочка с кодом</strong>, который можно подключать к разным скриптам.
+          </p>
+          <p>Для чего он нужен:</p>
+          <ol>
+            <li>Хранит полезный код и настройки, которые нужны сразу в нескольких местах игры.</li>
+            <li>Помогает <strong>не писать одни и те же команды много раз</strong>.</li>
+          </ol>
+          <div class="tip">
+            <strong>Пример из жизни:</strong>
+            Если у тебя в игре 10 разных мечей и для каждого нужно считать урон, лучше записать формулу один раз в <code class="inline">ModuleScript</code> и просто подключать её к каждому мечу.
+          </div>
+        </section>
+
+        <section>
+          <h2>5. Небольшой пример подключения ModuleScript</h2>
+          <p>
+            Так можно подключить <code class="inline">ModuleScript</code> внутри обычного скрипта,
+            чтобы не повторять один и тот же код:
+          </p>
+
+          <pre><code class="language-lua">-- Подключаем модуль с готовыми функциями
+local helper = require(script.Parent.ModuleScript)
+
+-- Используем команду из модуля
+helper.sayHello()</code></pre>
+        </section>
+      </main>
+    </div>
+
+    <!-- Подключение скриптов Prism.js и компонента для языка Lua -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-lua.min.js"></script>
+  </body>
+</html>

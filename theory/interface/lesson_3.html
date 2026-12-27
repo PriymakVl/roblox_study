@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Внешний вид и физика объектов (Properties)</title>
+    <link rel="stylesheet" href="../assets/interface.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Внешний вид и физика объектов (Properties)</h1>
+        <div class="goal-box">
+            <strong>Цель занятия:</strong> Понять, почему детали падают при запуске игры и как сделать стеклянные стены или секретные проходы.
+        </div>
+        
+            <h2>1. Внешний вид (Appearance)</h2>
+            <ul>
+                <li><strong>BrickColor / Color</strong> — выбор цвета детали.</li>
+                <li><strong>Material</strong> — текстура и поведение поверхности (<em>Neon</em> светится, <em>Glass</em> выглядит как стекло, <em>Wood</em> — дерево, <em>Ice</em> — скользкий лёд).</li>
+                <li><strong>Transparency</strong> — прозрачность от <code>0</code> (полностью видимый) до <code>1</code> (невидимый).</li>
+            </ul>
+            <h2>2. Физика детали (Behavior) — САМОЕ ВАЖНОЕ</h2>
+            <ul>
+                <li><strong>Anchored (Якорь)</strong> — если галочка <strong>включена</strong>, деталь намертво висит в воздухе. Если выключена — деталь упадёт вниз под действием гравитации и игрок сможет её толкать.</li>
+                <li><strong>CanCollide (Столкновение)</strong> — если галочка <strong>включена</strong>, объект твёрдый. Если выключена — персонаж проходит сквозь него как сквозь призрака.</li>
+            </ul>
+        
+        <div class="practice-box">
+            <h3>Практическое задание</h3>
+            <p>Построить мост из висящих в воздухе неоновых платформ (включить <code>Anchored</code>). Сделать две одинаковые двери рядом: у одной оставить <code>CanCollide = true</code> (тупик), у второй поставить <code>CanCollide = false</code> (секретный проход).</p>
+        </div>
+    
+    </div>
+</body>
+</html>

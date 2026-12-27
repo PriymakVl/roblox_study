@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roblox — способы добавления Script</title>
+    <link rel="stylesheet" href="../assets/style.css" />
+    <!-- Подключение темы для подсветки синтаксиса Prism.js -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Способы добавления Script в Roblox</h1>
+        <p>Учимся создавать новый скрипт тремя удобными способами в Roblox Studio</p>
+      </header>
+
+      <main>
+        <section>
+          <h2>1. Способ — кнопка «+» (самый быстрый)</h2>
+          <p>
+            Это самый простой и популярный способ. Чтобы добавить скрипт в окне
+            <strong>Explorer</strong>:
+          </p>
+          <ol>
+            <li>Наведи курсор на <code class="inline">Workspace</code>, <code class="inline">Part</code> или <code class="inline">ServerScriptService</code>.</li>
+            <li>Нажми на появившуюся кнопку <strong>+</strong> рядом с названием.</li>
+            <li>Выбери в списке <code class="inline">Script</code>.</li>
+          </ol>
+        </section>
+
+        <section>
+          <h2>2. Способ — правая кнопка мыши</h2>
+          <p>
+            Если тебе привычнее пользоваться меню правой кнопки мыши:
+          </p>
+          <ol>
+            <li>Нажми правой кнопкой мыши по нужной детали (<code class="inline">Part</code>) или папке.</li>
+            <li>В открывшемся меню выбери <strong>Insert Object</strong>.</li>
+            <li>Найди и нажми <code class="inline">Script</code>.</li>
+          </ol>
+        </section>
+
+        <section>
+          <h2>3. Способ — через вкладку Model</h2>
+          <p>
+            Добавить скрипт можно и через верхнюю панель инструментов Roblox Studio:
+          </p>
+          <ol>
+            <li>Выдели нужный <code class="inline">Part</code> или папку в окне <strong>Explorer</strong>.</li>
+            <li>Перейди на вкладку <strong>Model</strong> вверху экрана.</li>
+            <li>Нажми кнопку <code class="inline">Script</code>.</li>
+          </ol>
+
+          <div class="tip">
+            <strong>Запомни:</strong>
+            <code class="inline">Script</code> можно добавить в разные места игры — например, в
+            <code class="inline">Workspace</code>, <code class="inline">Part</code> или
+            <code class="inline">ServerScriptService</code>. Выбирай тот способ, который тебе удобнее!
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Подключение скриптов Prism.js и компонента для языка Lua -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-lua.min.js"></script>
+  </body>
+</html>
