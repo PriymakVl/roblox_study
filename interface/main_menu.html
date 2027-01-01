@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox Studio: Главное меню редактора</title>
+    <link rel="stylesheet" href="assets/interface.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Roblox Studio: Главное меню редактора</h1>
+
+        <div class="goal-box">
+            <strong>Цель занятия:</strong> Познакомиться с пунктами верхнего меню Roblox Studio и понять, какие основные действия и настройки скрываются в каждом из них.
+        </div>
+
+        <!-- Изображение меню -->
+        <div class="window-card">
+            <div class="window-image" style="flex: 1; width: 100%;">
+                <img src="assets/img/main_menu.png" alt="Верхнее меню в Roblox Studio">
+                <span class="img-caption">Главное меню Roblox Studio: File, Edit, View, Plugins, Test, Window, Help</span>
+            </div>
+        </div>
+
+        <!-- Карточка 1: File -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>1. File (Файл)</h2>
+                <p><strong>Назначение:</strong> Управление проектами, сохранение, публикация игр и доступ к общим настройкам редактора.</p>
+                <ul>
+                    <li><strong>Работа с файлами</strong> — создание нового проекта, открытие локальных файлов (<code>.rbxl</code>), сохранение и публикация игры в Roblox.</li>
+                    <li><strong>Настройки</strong> — доступ к <code>Game Settings</code> (настройки самой игры) и <code>Studio Settings</code> (настройки редактора).</li>
+                    <li><strong>Импорт и экспорт</strong> — загрузка 3D-моделей и сохранение сцены в другие форматы.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Карточка 2: Edit -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>2. Edit (Правка)</h2>
+                <p><strong>Назначение:</strong> Стандартные операции редактирования объектов и текста, а также управление историей действий.</p>
+                <ul>
+                    <li><strong>Буфер обмена</strong> — вырезать, копировать, вставить и дублировать выделенные объекты.</li>
+                    <li><strong>История действий</strong> — отмена (<code>Undo</code>) и повтор (<code>Redo</code>) последних изменений.</li>
+                    <li><strong>Выделение и поиск</strong> — быстрое выделение всех объектов и поиск нужных элементов.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Карточка 3: View -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>3. View (Вид)</h2>
+                <p><strong>Назначение:</strong> Управление отображением панелей, окон инструментов и вспомогательных элементов в рабочей области.</p>
+                <ul>
+                    <li><strong>Окна редактора</strong> — включение и скрытие окон <code>Explorer</code>, <code>Properties</code>, <code>Toolbox</code>, <code>Output</code> и других.</li>
+                    <li><strong>Отображение сцены</strong> — переключение полноэкранного режима, настройка сетки, статистики производительности и визуальных подсказок.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Карточка 4: Plugins -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>4. Plugins (Плагины)</h2>
+                <p><strong>Назначение:</strong> Быстрый доступ к управлению установленными расширениями и инструментами сообщества.</p>
+                <ul>
+                    <li><strong>Управление</strong> — открытие окна установленных плагинов для их включения, отключения или обновления.</li>
+                    <li><strong>Сохранение</strong> — сохранение собственных скриптов как локальных плагинов.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Карточка 5: Test -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>5. Test (Тестирование)</h2>
+                <p><strong>Назначение:</strong> Запуск, остановка и симуляция игры для проверки её работы перед публикацией.</p>
+                <ul>
+                    <li><strong>Режимы запуска</strong> — обычный запуск (<code>Play</code>), запуск с позиции камеры (<code>Play Here</code>) и запуск симуляции физики (<code>Run</code>).</li>
+                    <li><strong>Симуляция</strong> — эмуляция разных устройств (телефоны, планшеты) и тестирование мультиплеера с несколькими игроками.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Карточка 6: Window -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>6. Window (Окно)</h2>
+                <p><strong>Назначение:</strong> Управление расположением и организацией открытых окон и вкладок в интерфейсе Studio.</p>
+                <ul>
+                    <li><strong>Сброс интерфейса</strong> — возвращение расположения всех панелей к стандартному виду, если окна были случайно сдвинуты или закрыты.</li>
+                    <li><strong>Раскладка</strong> — переключение между открытыми файлами проектов и управление группами окон.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Карточка 7: Help -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>7. Help (Справка)</h2>
+                <p><strong>Назначение:</strong> Получение справочной информации, документации и технической поддержки.</p>
+                <ul>
+                    <li><strong>Документация</strong> — быстрый переход на портал для разработчиков (Creator Hub) и руководства по языку <strong>Luau</strong>.</li>
+                    <li><strong>О программе</strong> — просмотр текущей версии Roblox Studio и списка горячих клавиш.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Блок практики -->
+        <div class="practice-box">
+            <h3>Практическое задание</h3>
+            <p>Откройте меню <strong>View</strong> и попробуйте скрыть, а затем снова включить окно <strong>Output</strong>. После этого загляните в меню <strong>File</strong> → <strong>Studio Settings</strong>, чтобы посмотреть доступные настройки редактора.</p>
+        </div>
+    </div>
+</body>
+</html>

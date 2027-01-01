@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox Studio: Создание блоков (Part)</title>
+    <link rel="stylesheet" href="../assets/interface.css">
+</head>
+<body>
+    <div class="container">
+
+        <h1>Roblox Studio: Создание блоков (Part)</h1>
+
+        <div class="goal-box">
+            <strong>Цель занятия:</strong> Научиться создавать базовые строительные блоки (<strong>Part</strong>) через вкладку <strong>Home</strong>, различать все 5 доступных форм и понимать, где каждая из них применяется при строительстве игрового мира.
+        </div>
+
+        <!-- Общий вид выпадающего меню Part -->
+        <div class="window-card">
+            <div class="window-image">
+                <img src="../assets/img/part_create.png" alt="Выпадающее меню выбора формы детали Part">
+                <span class="img-caption">Меню выбора формы детали Part</span>
+            </div>
+            <div class="window-info">
+                <h2>Как создать Part</h2>
+                <p>Детали (<code>Part</code>) — это основные «кирпичики», из которых строится большинство объектов в Roblox Studio: стены, дороги, платформы, мебель, препятствия и декорации.</p>
+                <ul>
+                    <li>Перейдите на вкладку <strong>Home</strong> (или <strong>Model</strong>) и нажмите на иконку <strong>Part</strong> — на сцене сразу появится стандартный блок (<code>Block</code>).</li>
+                    <li>Нажмите на <strong>стрелочку справа</strong> от кнопки <strong>Part</strong>, чтобы открыть выпадающее меню и выбрать одну из <strong>5 базовых форм</strong>: <code>Block</code>, <code>Sphere</code>, <code>Wedge</code>, <code>Corner Wedge</code> или <code>Cylinder</code>.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 1. Block -->
+        <div class="window-card">
+            <div class="window-image">
+                <img src="../assets/img/part_block.webp" alt="Деталь формы Block (Блок)">
+                <span class="img-caption">Block (Блок / Куб)</span>
+            </div>
+            <div class="window-info">
+                <h2>1. Block (Блок)</h2>
+                <p>Самая популярная и универсальная форма по умолчанию. Представляет собой прямоугольный параллелепипед или куб.</p>
+                <ul>
+                    <li><strong>Где используется:</strong> полы, стены, потолки, платформы, лестницы, столы, ящики и фундаменты зданий.</li>
+                    <li><strong>Совет:</strong> с помощью инструмента <strong>Scale</strong> (<kbd>Ctrl</kbd>+<kbd>3</kbd>) из блока можно сделать тонкую панель, длинную балку или высокую колонну.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 2. Sphere -->
+        <div class="window-card">
+            <div class="window-image">
+                <img src="../assets/img/part_sphere.webp" alt="Деталь формы Sphere (Шар)">
+                <span class="img-caption">Sphere (Шар / Сфера)</span>
+            </div>
+            <div class="window-info">
+                <h2>2. Sphere (Шар)</h2>
+                <p>Идеально круглая сфера, которая подчиняется физике качения, если не закреплена.</p>
+                <ul>
+                    <li><strong>Где используется:</strong> мячи, колёса (при сплющивании), планеты, лампочки, купола, кроны деревьев и округлые декорации.</li>
+                    <li><strong>Важно:</strong> если не включить <strong>Anchor</strong>, шар покатится по наклонной поверхности или от столкновения с игроком.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 3. Wedge -->
+        <div class="window-card">
+            <div class="window-image">
+                <img src="../assets/img/part_wedge.webp" alt="Деталь формы Wedge (Клин)">
+                <span class="img-caption">Wedge (Клин)</span>
+            </div>
+            <div class="window-info">
+                <h2>3. Wedge (Клин)</h2>
+                <p>Треугольная призма со скошенной гранью (рампой), позволяющая создавать плавные подъёмы и углы.</p>
+                <ul>
+                    <li><strong>Где используется:</strong> скаты крыш, пандусы, трамплины для транспорта, склоны гор и обтекаемые части машин или кораблей.</li>
+                    <li><strong>Совет:</strong> поворачивайте клин с шагом <code>90°</code> или <code>45°</code> (настройка <strong>Snap to Grid</strong>), чтобы точно стыковать его со стенами.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 4. Corner Wedge -->
+        <div class="window-card">
+            <div class="window-image">
+                <img src="../assets/img/part_corner_wedge.webp" alt="Деталь формы Corner Wedge (Угловой клин)">
+                <span class="img-caption">Corner Wedge (Угловой клин)</span>
+            </div>
+            <div class="window-info">
+                <h2>4. Corner Wedge (Угловой клин)</h2>
+                <p>Пирамидальная форма, предназначенная для аккуратного соединения двух обычных клиньев (<code>Wedge</code>) на углах постройки.</p>
+                <ul>
+                    <li><strong>Где используется:</strong> углы скатных крыш, пирамиды, наконечники башен, декоративные фаски и сложные многогранные конструкции.</li>
+                    <li><strong>Совет:</strong> используйте вместе с обычным <code>Wedge</code> — так можно собрать аккуратную четырёхскатную крышу без щелей.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 5. Cylinder -->
+        <div class="window-card">
+            <div class="window-image">
+                <img src="../assets/img/part_cylinder.webp" alt="Деталь формы Cylinder (Цилиндр)">
+                <span class="img-caption">Cylinder (Цилиндр)</span>
+            </div>
+            <div class="window-info">
+                <h2>5. Cylinder (Цилиндр)</h2>
+                <p>Объёмная труба или диск с круглым основанием. По умолчанию располагается горизонтально или вертикально в зависимости от поворота.</p>
+                <ul>
+                    <li><strong>Где используется:</strong> колонны, стволы деревьев, трубы, бочки, колёса автомобилей, монеты и ступеньки винтовой лестницы.</li>
+                    <li><strong>Совет:</strong> при масштабировании цилиндра следите за равномерностью, чтобы круг не превратился в овал.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Сравнительная таблица -->
+        <h2>Краткая шпаргалка по формам Part</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Название</th>
+                    <th>Форма</th>
+                    <th>Частое применение</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><code>Block</code></td>
+                    <td>Куб / параллелепипед</td>
+                    <td>Стены, полы, платформы, мебель</td>
+                </tr>
+                <tr>
+                    <td><code>Sphere</code></td>
+                    <td>Шар</td>
+                    <td>Мячи, купола, декор, планеты</td>
+                </tr>
+                <tr>
+                    <td><code>Wedge</code></td>
+                    <td>Клин (рампа)</td>
+                    <td>Крыши, трамплины, пандусы</td>
+                </tr>
+                <tr>
+                    <td><code>Corner Wedge</code></td>
+                    <td>Угловой клин</td>
+                    <td>Углы крыш, пирамиды, шпили</td>
+                </tr>
+                <tr>
+                    <td><code>Cylinder</code></td>
+                    <td>Цилиндр</td>
+                    <td>Колонны, трубы, стволы, колёса</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+</body>
+</html>

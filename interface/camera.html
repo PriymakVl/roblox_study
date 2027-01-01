@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox Studio: Управление камерой</title>
+    <link rel="stylesheet" href="assets/interface.css">
+</head>
+<body>
+    <div class="container">
+        <span class="badge">Модуль 1 • Основы навигации</span>
+        <h1>Roblox Studio: Управление камерой</h1>
+
+        <div class="goal-box">
+            <strong>Цель занятия:</strong> Научиться свободно и точно перемещаться по 3D-сцене, освоить вращение и панорамирование камеры, а также быстро находить и фокусироваться на нужных объектах.
+        </div>
+
+        <h2>1. Базовое управление камерой</h2>
+        <p>В Roblox Studio камера работает как свободный дрон: вы можете летать в любую сторону, менять высоту и осматриваться вокруг себя.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 32%;">Клавиша / Действие</th>
+                    <th>Что происходит</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> или стрелки</td>
+                    <td>Полёт камеры <strong>вперёд</strong>, <strong>влево</strong>, <strong>назад</strong> и <strong>вправо</strong> относительно текущего направления взгляда.</td>
+                </tr>
+                <tr>
+                    <td><kbd>E</kbd> / <kbd>Q</kbd></td>
+                    <td>Плавный <strong>подъём вверх</strong> (<kbd>E</kbd>) и <strong>спуск вниз</strong> (<kbd>Q</kbd>). Работает строго по вертикали.</td>
+                </tr>
+                <tr>
+                    <td><kbd>Shift</kbd> + движение</td>
+                    <td><strong>Замедленный режим.</strong> Удерживайте <kbd>Shift</kbd>, пока двигаете камеру клавишами <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> или <kbd>Q</kbd>/<kbd>E</kbd>, чтобы точно подлететь к мелким деталям.</td>
+                </tr>
+                <tr>
+                    <td><strong>Зажать ПКМ</strong> + мышь</td>
+                    <td><strong>Вращение взгляда.</strong> Удерживая правую кнопку мыши, можно осматриваться на 360° по сторонам, вверх и вниз.</td>
+                </tr>
+                <tr>
+                    <td><strong>Колёсико мыши</strong> (крутить)</td>
+                    <td>Быстрое <strong>приближение</strong> (вперёд) и <strong>отдаление</strong> (назад) камеры.</td>
+                </tr>
+                <tr>
+                    <td><strong>Зажать колёсико</strong> + мышь</td>
+                    <td><strong>Панорамирование (сдвиг).</strong> Передвигает камеру вбок, вверх или вниз в плоскости экрана без поворота взгляда.</td>
+                </tr>
+                <tr>
+                    <td><kbd>F</kbd></td>
+                    <td><strong>Фокусировка.</strong> Мгновенно подлетает к выделенному объекту и центрирует его на экране.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>2. Удобные комбинации и хитрости</h2>
+        <ul>
+            <li><strong>Свободный полёт (как в играх):</strong> зажмите <strong>ПКМ</strong> и одновременно нажимайте <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>. Так можно облететь всю карту за пару секунд, направляя движение мышью.</li>
+            <li><strong>Потерялись в сцене?</strong> Если вы улетели слишком далеко и ничего не видите, выберите любой объект в окне <code>Explorer</code> (например, <code>SpawnLocation</code> или <code>Baseplate</code>) и нажмите <kbd>F</kbd> — камера сразу вернётся к нему.</li>
+            <li><strong>Настройка скорости камеры:</strong> если камера летает слишком быстро или слишком медленно, перейдите в меню <code>File → Studio Settings → Studio → Camera</code> и измените параметр <code>Camera Speed</code>.</li>
+            <li><strong>Куб ориентации (View Selector):</strong> в правом верхнем углу экрана находится 3D-куб со сторонами света. Нажимая на его грани (<code>Top</code>, <code>Front</code>, <code>Right</code> и др.), можно мгновенно выровнять камеру строго под прямым углом.</li>
+        </ul>
+
+        <h2>3. Типичные ошибки новичков</h2>
+        <ul>
+            <li><strong>Клавиши не работают:</strong> убедитесь, что вы кликнули один раз в пустом месте 3D-сцены (окно <em>Viewport</em>). Если курсор активен в поле поиска или в скрипте, нажатия <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> будут печатать буквы вместо движения камеры.</li>
+            <li><strong>Слишком быстрое вращение:</strong> при зажатой ПКМ двигайте мышь плавно. Если чувствительность всё равно высокая, её можно снизить в <code>Studio Settings</code> в разделе <code>Camera</code> (параметр <code>Mouse Sensitivity</code>).</li>
+        </ul>
+
+        <div class="practice-box">
+            <h3>Практическое задание</h3>
+            <p>Выполните следующие шаги, чтобы закрепить навык:</p>
+            <ol>
+                <li>Облетите стартовую площадку по кругу, удерживая <strong>ПКМ</strong> и нажимая <kbd>W</kbd>, <kbd>A</kbd>, <kbd>S</kbd>, <kbd>D</kbd>.</li>
+                <li>Поднимитесь высоко над сценой с помощью <kbd>E</kbd>, а затем плавно спуститесь вниз с помощью <kbd>Q</kbd>.</li>
+                <li>В окне <code>Explorer</code> найдите и выделите объект <strong>SpawnLocation</strong>, после чего нажмите <kbd>F</kbd>, чтобы быстро сфокусироваться на нём.</li>
+                <li>Зажмите <kbd>Shift</kbd> и аккуратно приблизьтесь к углу платформы, используя <kbd>W</kbd> и вращение колёсиком мыши.</li>
+            </ol>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox Studio: Подробный обзор вкладки Home</title>
+    <link rel="stylesheet" href="../assets/interface.css">
+</head>
+<body>
+    <div class="container">
+
+        <h1>Roblox Studio: Вкладка Home (Главная)</h1>
+
+        <div class="goal-box">
+            <strong>Цель занятия:</strong> Подробно разобрать все инструменты и группы кнопок на вкладке <strong>Home</strong>, научиться управлять объектами, настраивать шаг сетки и открывать основные окна редактора.
+        </div>
+
+        <!-- Общий вид вкладки Home -->
+        <div class="window-card">
+            <div class="window-image" style="flex: 1; width: 100%;">
+                <img src="../assets/img/home_tab.png" alt="Выделенная вкладка Home в Roblox Studio">
+                <span class="img-caption">Вкладка Home — основная рабочая панель для создания и редактирования сцены</span>
+            </div>
+        </div>
+
+        <!-- 1. Инструменты трансформации -->
+        <div class="window-card">
+            <div class="window-image">
+                <img src="../assets/img/main_tools.png" alt="Инструменты Select, Move, Scale, Rotate, Transform">
+                <span class="img-caption">Группа инструментов Tools</span>
+            </div>
+            <div class="window-info">
+                <h2>1. Основные инструменты (Tools)</h2>
+                <p>Используются для выделения объектов в 3D-мире и изменения их положения, размера и поворота.</p>
+                <ul>
+                    <li><strong>Select</strong> (<kbd>Ctrl</kbd>+<kbd>1</kbd>) — выбор деталей и моделей на сцене. Также позволяет перетаскивать объекты мышью.</li>
+                    <li><strong>Move</strong> (<kbd>Ctrl</kbd>+<kbd>2</kbd>) — точное перемещение объекта по осям <code>X</code>, <code>Y</code> и <code>Z</code> с помощью цветных стрелок.</li>
+                    <li><strong>Scale</strong> (<kbd>Ctrl</kbd>+<kbd>3</kbd>) — изменение размеров (растягивание или сжатие) детали по выбранной оси.</li>
+                    <li><strong>Rotate</strong> (<kbd>Ctrl</kbd>+<kbd>4</kbd>) — вращение объекта вокруг своей оси с помощью цветных колец.</li>
+                    <li><strong>Transform</strong> (<kbd>Ctrl</kbd>+<kbd>5</kbd>) — универсальный инструмент, объединяющий перемещение, поворот и масштабирование в одном интерфейсе.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 2. Привязка к сетке (Snap to Grid) -->
+        <div class="window-card">
+            <div class="window-image">
+                <img src="../assets/img/geometry_tools.png" alt="Настройка шага перемещения и вращения">
+                <span class="img-caption">Настройка шага (Snap to Grid)</span>
+            </div>
+            <div class="window-info">
+                <h2>2. Настройка шага (Snap to Grid)</h2>
+                <p>Позволяет контролировать точность при перемещении, масштабировании и повороте деталей, чтобы объекты ровно стыковались друг с другом.</p>
+                <ul>
+                    <li><strong>Шаг перемещения (studs)</strong> — задаёт расстояние, на которое сдвигается объект за одно движение (на скриншоте установлено <code>1 studs</code>). Если снять галочку, объект будет двигаться плавно без привязки к сетке.</li>
+                    <li><strong>Шаг вращения (градусы)</strong> — определяет угол, на который поворачивается деталь (на скриншоте установлено <code>45°</code>). Для идеального выравнивания стен и углов обычно используют <code>90°</code>, <code>45°</code> или <code>15°</code>.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 3. Добавление объектов (Insert) -->
+        <div class="window-card">
+            <div class="window-image">
+                <img src="../assets/img/insert_tools.png" alt="Кнопки Part, Terrain, Character, GUI, Script, Import">
+                <span class="img-caption">Добавление элементов на сцену</span>
+            </div>
+            <div class="window-info">
+                <h2>3. Добавление объектов</h2>
+                <p>Быстрое создание базовых строительных блоков, ландшафта, персонажей, интерфейса и кода прямо из верхней панели.</p>
+                <ul>
+                    <li><strong>Part</strong> — добавляет базовую 3D-деталь. Стрелочка справа позволяет выбрать форму: блок (<code>Block</code>), шар (<code>Sphere</code>), клин (<code>Wedge</code>) или цилиндр (<code>Cylinder</code>).</li>
+                    <li><strong>Terrain</strong> — открывает генератор и редактор реалистичного ландшафта (горы, вода, трава, песок).</li>
+                    <li><strong>Character</strong> — вставляет шаблонную модель персонажа (аватара) для тестирования масштаба или создания NPC.</li>
+                    <li><strong>GUI</strong> — быстрое добавление элементов пользовательского интерфейса на экран игрока (кнопки, рамки, текст).</li>
+                    <li><strong>Script</strong> — создаёт новый скрипт на языке <strong>Luau</strong> для программирования игровой логики.</li>
+                    <li><strong>Import</strong> — загрузка готовых 3D-моделей и ресурсов с вашего компьютера в проект.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 4. Внешний вид и физика (Edit) -->
+        <div class="window-card">
+            <div class="window-image">
+                <img src="../assets/img/edit_tools.png" alt="Кнопки Material, Color, Group, Lock, Anchor">
+                <span class="img-caption">Редактирование свойств деталей</span>
+            </div>
+            <div class="window-info">
+                <h2>4. Внешний вид и свойства объектов</h2>
+                <p>Инструменты для быстрого оформления деталей, их объединения и управления физикой прямо на сцене.</p>
+                <ul>
+                    <li><strong>Material</strong> — открывает меню выбора текстуры поверхности (дерево, металл, стекло, кирпич, неон и др.).</li>
+                    <li><strong>Color</strong> — позволяет задать цвет выбранной детали из палитры.</li>
+                    <li><strong>Group</strong> (<kbd>Ctrl</kbd>+<kbd>G</kbd>) — объединяет несколько выделенных деталей в единую модель (<code>Model</code>) для удобного перемещения.</li>
+                    <li><strong>Lock</strong> — блокирует деталь от случайного выделения и сдвига в окне 3D-просмотра.</li>
+                    <li><strong>Anchor</strong> — закрепляет деталь в пространстве (эффект «якоря»). Закреплённые объекты не падают под действием гравитации и не сдвигаются при столкновении с игроком.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 5. Окна редактора -->
+        <div class="window-card">
+            <div class="window-image">
+                <img src="../assets/img/window_tools.png" alt="Кнопки Explorer, Properties, Toolbox, Assets">
+                <span class="img-caption">Управление окнами и ресурсами</span>
+            </div>
+            <div class="window-info">
+                <h2>5. Окна и библиотеки ресурсов</h2>
+                <p>Позволяет быстро открывать и скрывать главные рабочие панели Roblox Studio (подсвеченные кнопки означают, что окно сейчас открыто).</p>
+                <ul>
+                    <li><strong>Explorer</strong> — дерево всех объектов в игре. Позволяет выбирать, переименовывать, удалять и организовывать элементы сцены.</li>
+                    <li><strong>Properties</strong> — панель точных настроек выделенного объекта (размеры, координаты, прозрачность, цвет, физические свойства).</li>
+                    <li><strong>Toolbox</strong> — встроенный магазин готовых моделей, звуков, изображений и плагинов от сообщества Roblox.</li>
+                    <li><strong>Assets</strong> — менеджер ресурсов (<code>Asset Manager</code>) для управления файлами, загруженными конкретно в вашу игру.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Блок практики -->
+        <div class="practice-box">
+            <h3>Практическое задание</h3>
+            <p>Создайте новую деталь с помощью кнопки <strong>Part</strong>, измените её материал на <strong>Neon</strong> или <strong>Wood</strong> (кнопка <strong>Material</strong>) и задайте любой цвет через <strong>Color</strong>. Затем установите шаг перемещения <code>1 studs</code>, поднимите деталь немного вверх инструментом <strong>Move</strong> и обязательно нажмите <strong>Anchor</strong>, чтобы она не упала при запуске игры.</p>
+        </div>
+    </div>
+</body>
+</html>
