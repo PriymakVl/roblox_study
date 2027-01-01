@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox Studio: Удаление объектов (Part)</title>
+    <link rel="stylesheet" href="../assets/interface.css">
+</head>
+<body>
+    <div class="container">
+
+        <h1>Roblox Studio: Удаление объектов (Part)</h1>
+
+        <div class="goal-box">
+            <strong>Цель занятия:</strong> Научиться удалять ненужные детали (<strong>Part</strong>) и объекты из игры, чтобы очищать рабочее пространство, поддерживать порядок в проекте и оптимизировать нагрузку.
+        </div>
+
+        <!-- Карточка со скриншотом из Explorer -->
+        <div class="window-card">
+            <div class="window-image">
+                <img src="../assets/img/part_delete.png" alt="Контекстное меню детали Part с выделенным пунктом Delete">
+                <span class="img-caption">Пункт Delete в окне Explorer</span>
+            </div>
+            <div class="window-info">
+                <h2>Зачем удалять Part</h2>
+                <p>В процессе создания и тестирования игры всегда появляются лишние, тестовые или ошибочно созданные объекты. Своевременное удаление ненужных деталей решает несколько важных задач:</p>
+                <ul>
+                    <li><strong>Порядок в Explorer:</strong> отсутствие лишнего мусора позволяет быстрее ориентироваться в структуре проекта.</li>
+                    <li><strong>Оптимизация игры:</strong> каждый лишний объект тратит ресурсы компьютера игрока (на физику, рендеринг и оперативную память).</li>
+                    <li><strong>Предотвращение багов:</strong> забытые под картой или внутри стен блоки могут мешать персонажам, триггерам и скриптам.</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2>Способы удаления объектов в Roblox Studio</h2>
+
+        <!-- Способ 1: Клавиша Delete -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>1. Самый быстрый способ — клавиша Delete</h2>
+                <ol>
+                    <li>Выделите деталь <code>Part</code> (кликните по ней в окне <strong>Explorer</strong> или прямо на 3D-сцене).</li>
+                    <li>Нажмите клавишу <kbd>Delete</kbd> на клавиатуре (на macOS — <kbd>Backspace</kbd> или <kbd>Delete</kbd>).</li>
+                    <li>Объект будет мгновенно удалён.</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Способ 2: Контекстное меню в Explorer -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>2. Через контекстное меню в Explorer (как на скриншоте)</h2>
+                <ol>
+                    <li>Найдите ненужный объект <code>Part</code> в списке окна <strong>Explorer</strong>.</li>
+                    <li>Нажмите по нему <strong>правой кнопкой мыши (ПКМ)</strong>.</li>
+                    <li>В появившемся контекстном меню выберите пункт <strong>Delete</strong>.</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Способ 3: Через контекстное меню на сцене -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>3. Через контекстное меню прямо на сцене (Viewport)</h2>
+                <ol>
+                    <li>Нажмите <strong>правой кнопкой мыши (ПКМ)</strong> по детали прямо в окне просмотра 3D-мира.</li>
+                    <li>В открывшемся меню выберите пункт <strong>Delete</strong>.</li>
+                    <li>Это удобно, если объект прямо перед глазами и вы не хотите искать его в списке.</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Важная подсказка: Отмена удаления -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>💡 Что делать, если удалили случайно?</h2>
+                <p>Если вы удалили не ту деталь по ошибке, не паникуйте! Её можно вернуть в один клик:</p>
+                <ul>
+                    <li>Нажмите комбинацию клавиш <kbd>Ctrl</kbd> + <kbd>Z</kbd> (на macOS: <kbd>Cmd</kbd> + <kbd>Z</kbd>) — это действие <strong>Undo (Отмена)</strong>.</li>
+                    <li>Удалённый объект сразу вернётся на своё место в Explorer и на сцене.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Шпаргалка по способам -->
+        <h2>Краткая шпаргалка по способам удаления</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Способ</th>
+                    <th>Действие</th>
+                    <th>Когда удобнее</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Клавиша</strong></td>
+                    <td>Выделить → <kbd>Delete</kbd></td>
+                    <td>Самый быстрый и частый способ в работе</td>
+                </tr>
+                <tr>
+                    <td><strong>Контекстное меню (Explorer)</strong></td>
+                    <td>ПКМ по объекту → <strong>Delete</strong></td>
+                    <td>Когда работаете со списком объектов</td>
+                </tr>
+                <tr>
+                    <td><strong>Контекстное меню (Сцена)</strong></td>
+                    <td>ПКМ по детали на сцене → <strong>Delete</strong></td>
+                    <td>Когда деталь хорошо видна прямо перед вами</td>
+                </tr>
+                <tr>
+                    <td><strong>Массовое удаление</strong></td>
+                    <td>Выделить несколько деталей → <kbd>Delete</kbd></td>
+                    <td>Для очистки группы ненужных блоков за один раз</td>
+                </tr>
+                <tr>
+                    <td><strong>Отмена действия</strong></td>
+                    <td><kbd>Ctrl</kbd> + <kbd>Z</kbd></td>
+                    <td>Если удалили объект по ошибке и нужно его вернуть</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Практическое задание -->
+        <div class="practice-box">
+            <h3>Практическое задание</h3>
+            <ol>
+                <li>Создайте на сцене 4 новых блока (<code>Part</code>).</li>
+                <li>Удалите первый блок в окне <strong>Explorer</strong> через <strong>ПКМ → Delete</strong>.</li>
+                <li>Выделите второй блок на сцене и удалите его с помощью клавиши <kbd>Delete</kbd>.</li>
+                <li>Нажмите правой кнопкой мыши по третьему блоку прямо в 3D-окне и выберите <strong>Delete</strong>.</li>
+                <li>Удалите четвёртый блок любым способом, а затем нажмите <kbd>Ctrl</kbd> + <kbd>Z</kbd>, чтобы убедиться, что он вернулся на сцену.</li>
+            </ol>
+        </div>
+
+    </div>
+</body>
+</html>

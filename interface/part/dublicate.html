@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox Studio: Дублирование объектов (Part)</title>
+    <link rel="stylesheet" href="../assets/interface.css">
+</head>
+<body>
+    <div class="container">
+
+        <h1>Roblox Studio: Дублирование объектов (Part)</h1>
+
+        <div class="goal-box">
+            <strong>Цель занятия:</strong> Научиться быстро создавать точные копии деталей (<strong>Part</strong>) с сохранением всех их свойств (размера, цвета, материала и настроек), чтобы ускорить строительство в Roblox Studio.
+        </div>
+
+        <!-- Карточка со скриншотом из Explorer -->
+        <div class="window-card">
+            <div class="window-image">
+                <img src="../assets/img/part_duplicate.png" alt="Контекстное меню детали Part с выделенным пунктом Duplicate">
+                <span class="img-caption">Пункт Duplicate в окне Explorer</span>
+            </div>
+            <div class="window-info">
+                <h2>Зачем дублировать Part</h2>
+                <p>Когда вы строите забор, лестницу, колонны или повторяющиеся препятствия, создавать каждый блок заново и настраивать его вручную слишком долго. Дублирование создаёт точную копию выделенного объекта:</p>
+                <ul>
+                    <li><strong>Сохранение всех свойств:</strong> копия сразу получает нужный размер, цвет, материал, прозрачность и состояние <code>Anchored</code>.</li>
+                    <li><strong>Экономия времени:</strong> достаточно один раз настроить деталь и просто размножить её.</li>
+                    <li><strong>Копирование вместе со скриптами:</strong> если внутри <code>Part</code> есть скрипт или другие объекты, они продублируются вместе с ним.</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2>Способы дублирования в Roblox Studio</h2>
+
+        <!-- Способ 1: Горячие клавиши Ctrl + D -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>1. Самый быстрый способ — Ctrl + D</h2>
+                <ol>
+                    <li>Выделите нужный объект <code>Part</code> в окне <strong>Explorer</strong> или прямо на 3D-сцене.</li>
+                    <li>Нажмите комбинацию клавиш <kbd>Ctrl</kbd> + <kbd>D</kbd> (на macOS: <kbd>Cmd</kbd> + <kbd>D</kbd>).</li>
+                    <li>Новая копия появится в списке <strong>Explorer</strong>, а на сцене она будет находиться точно в том же месте (или чуть выше, если включено столкновение).</li>
+                    <li>Сразу перетащите копию в сторону с помощью инструмента <strong>Move</strong>, чтобы отделить её от оригинала.</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Способ 2: Контекстное меню в Explorer -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>2. Через контекстное меню в Explorer (как на скриншоте)</h2>
+                <ol>
+                    <li>Откройте окно <strong>Explorer</strong> и найдите нужный объект <code>Part</code> в папке <code>Workspace</code>.</li>
+                    <li>Нажмите по нему <strong>правой кнопкой мыши (ПКМ)</strong>.</li>
+                    <li>В открывшемся меню выберите пункт <strong>Duplicate</strong>.</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Способ 3: Копирование и вставка -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>3. Копирование и вставка (Ctrl + C / Ctrl + V)</h2>
+                <ol>
+                    <li>Выделите деталь <code>Part</code> и нажмите <kbd>Ctrl</kbd> + <kbd>C</kbd> (копировать).</li>
+                    <li>Чтобы вставить копию на то же место, используйте <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd> (<strong>Paste Into</strong> / вставка в оригинальную позицию) или обычное <kbd>Ctrl</kbd> + <kbd>V</kbd>.</li>
+                    <li>Этот способ особенно удобен, когда нужно перенести копию детали в другую папку или модель.</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Важная подсказка -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>💡 Важно: не оставляйте копии друг внутри друга!</h2>
+                <p>При дублировании через <kbd>Ctrl</kbd> + <kbd>D</kbd> новая деталь часто появляется <strong>точно внутри</strong> старой, из-за чего кажется, что ничего не произошло.</p>
+                <ul>
+                    <li>После нажатия <kbd>Ctrl</kbd> + <kbd>D</kbd> всегда проверяйте список <strong>Explorer</strong> — там появится второй <code>Part</code>.</li>
+                    <li>Если два блока остались в одном месте, их текстуры начнут мерцать (это называется <em>Z-fighting</em>). Сразу сдвигайте копию в сторону инструментом <strong>Move</strong>.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Шпаргалка по способам -->
+        <h2>Краткая шпаргалка по способам дублирования</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Способ</th>
+                    <th>Действие</th>
+                    <th>Когда удобнее</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Горячие клавиши</strong></td>
+                    <td>Выделить → <kbd>Ctrl</kbd> + <kbd>D</kbd></td>
+                    <td>Самый быстрый способ при строительстве</td>
+                </tr>
+                <tr>
+                    <td><strong>Контекстное меню</strong></td>
+                    <td>ПКМ по объекту → <strong>Duplicate</strong></td>
+                    <td>Для новичков и наглядного выбора в Explorer</td>
+                </tr>
+                <tr>
+                    <td><strong>Копировать / Вставить</strong></td>
+                    <td><kbd>Ctrl</kbd> + <kbd>C</kbd> → <kbd>Ctrl</kbd> + <kbd>V</kbd></td>
+                    <td>Если нужно вставить копию внутрь другой модели или папки</td>
+                </tr>
+                <tr>
+                    <td><strong>Массовое дублирование</strong></td>
+                    <td>Выделить несколько → <kbd>Ctrl</kbd> + <kbd>D</kbd></td>
+                    <td>Когда нужно скопировать сразу ряд блоков или всю стену</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Практическое задание -->
+        <div class="practice-box">
+            <h3>Практическое задание</h3>
+            <ol>
+                <li>Создайте один блок (<code>Part</code>) и сделайте из него столбик: вытяните вверх, покрасьте в коричневый цвет и выберите материал <code>Wood</code>.</li>
+                <li>Создайте вторую копию столбика через <strong>ПКМ → Duplicate</strong> в окне <strong>Explorer</strong> и сдвиньте её в сторону.</li>
+                <li>С помощью <kbd>Ctrl</kbd> + <kbd>D</kbd> сделайте ещё 3 копии, чтобы получился ровный забор из 5 столбиков.</li>
+            </ol>
+        </div>
+
+    </div>
+</body>
+</html>

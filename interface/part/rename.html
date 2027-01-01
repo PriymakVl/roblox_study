@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox Studio: Переименование объектов (Part)</title>
+    <link rel="stylesheet" href="../assets/interface.css">
+</head>
+<body>
+    <div class="container">
+
+        <h1>Roblox Studio: Переименование объектов (Part)</h1>
+
+        <div class="goal-box">
+            <strong>Цель занятия:</strong> Научиться переименовывать детали (<strong>Part</strong>) и другие объекты в окне <strong>Explorer</strong>, чтобы поддерживать порядок в проекте и легко обращаться к ним из скриптов.
+        </div>
+
+        <!-- Карточка со скриншотом из Explorer -->
+        <div class="window-card">
+            <div class="window-image">
+                <img src="../assets/img/part_rename.png" alt="Контекстное меню детали Part с выделенным пунктом Rename">
+                <span class="img-caption">Пункт Rename в окне Explorer</span>
+            </div>
+            <div class="window-info">
+                <h2>Зачем переименовывать Part</h2>
+                <p>Когда вы создаёте новые блоки, Roblox Studio автоматически называет их одинаково — <code>Part</code>. Если в игре десятки деталей (стены, двери, ловушки, монеты), в списке <strong>Explorer</strong> быстро становится трудно разобраться.</p>
+                <ul>
+                    <li><strong>Порядок в проекте:</strong> по имени сразу понятно, что это за объект (например, <code>WallLeft</code>, <code>Door</code> или <code>LavaFloor</code>).</li>
+                    <li><strong>Удобство для скриптов:</strong> при написании кода на Luau обращаться к уникальному имени намного проще и надёжнее (например, <code>workspace.LavaFloor</code>).</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2>Способы переименования в Explorer</h2>
+
+        <!-- Способ 1: Контекстное меню -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>1. Через контекстное меню (как на скриншоте)</h2>
+                <ol>
+                    <li>Откройте окно <strong>Explorer</strong> и раскройте папку <code>Workspace</code>.</li>
+                    <li>Найдите нужный объект <code>Part</code> и нажмите по нему <strong>правой кнопкой мыши (ПКМ)</strong>.</li>
+                    <li>В открывшемся меню выберите пункт <strong>Rename</strong>.</li>
+                    <li>Введите новое название и нажмите <kbd>Enter</kbd>, чтобы сохранить.</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Способ 2: Горячая клавиша F2 -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>2. Быстрый способ — клавиша F2</h2>
+                <ol>
+                    <li>Кликните по нужному объекту <code>Part</code> в окне <strong>Explorer</strong> один раз (чтобы выделить его).</li>
+                    <li>Нажмите клавишу <kbd>F2</kbd> на клавиатуре.</li>
+                    <li>Введите новое имя и подтвердите нажатием <kbd>Enter</kbd>.</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Способ 3: Два медленных клика -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>3. Два медленных клика мышкой</h2>
+                <ol>
+                    <li>Кликните по названию <code>Part</code> в <strong>Explorer</strong> один раз, чтобы выделить строку.</li>
+                    <li>Подождите секунду и кликните по тексту названия ещё раз (не двойным щелчком, а именно с паузой).</li>
+                    <li>Когда текст выделится для редактирования, введите новое имя и нажмите <kbd>Enter</kbd>.</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Способ 4: Через Properties -->
+        <div class="window-card">
+            <div class="window-info">
+                <h2>4. Через окно Properties (Свойства)</h2>
+                <ol>
+                    <li>Выделите деталь <code>Part</code> на сцене или в окне <strong>Explorer</strong>.</li>
+                    <li>Откройте окно <strong>Properties</strong> и найдите поле <code>Name</code> в разделе <strong>Data</strong>.</li>
+                    <li>Нажмите на значение <code>Part</code> справа от слова <code>Name</code>, введите новое название и нажмите <kbd>Enter</kbd>.</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Шпаргалка по способам -->
+        <h2>Краткая шпаргалка по способам переименования</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Способ</th>
+                    <th>Действие</th>
+                    <th>Когда удобнее</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Контекстное меню</strong></td>
+                    <td>ПКМ по объекту → <strong>Rename</strong></td>
+                    <td>Для новичков и наглядного выбора действия</td>
+                </tr>
+                <tr>
+                    <td><strong>Клавиша</strong></td>
+                    <td>Выделить → <kbd>F2</kbd></td>
+                    <td>Самый быстрый способ при работе с большим числом деталей</td>
+                </tr>
+                <tr>
+                    <td><strong>Мышь</strong></td>
+                    <td>Два медленных клика по имени</td>
+                    <td>Когда рука уже на мышке</td>
+                </tr>
+                <tr>
+                    <td><strong>Окно Properties</strong></td>
+                    <td>Поле <code>Name</code> в разделе <strong>Data</strong></td>
+                    <td>Если вы уже настраиваете другие свойства объекта</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Практическое задание -->
+        <div class="practice-box">
+            <h3>Практическое задание</h3>
+            <ol>
+                <li>Создайте на сцене три новых блока (<code>Part</code>).</li>
+                <li>Переименуйте первый блок через <strong>ПКМ → Rename</strong> в <code>Floor</code>.</li>
+                <li>Переименуйте второй блок с помощью клавиши <kbd>F2</kbd> в <code>Wall</code>.</li>
+                <li>Переименуйте третий блок через свойство <code>Name</code> в окне <strong>Properties</strong> в <code>Roof</code>.</li>
+            </ol>
+        </div>
+
+    </div>
+</body>
+</html>
